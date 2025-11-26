@@ -1,0 +1,9 @@
+﻿@model ProductoDetalleViewModel
+
+<h2>@Model.Nombre</h2>
+<p>Precio: $@Model.Precio</p>
+@if (Model.EnStock)
+{
+    <p>¡Disponible!</p>
+}
+
